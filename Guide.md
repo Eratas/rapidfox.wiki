@@ -1,4 +1,4 @@
-# ⚙️ RapidFox: Zen/Firefox Optimization Guide (v7.0)
+# ⚡ RapidFox: Zen / Firefox Optimization Guide (v7.1)
 
 A highly structured and comprehensive performance guide for Firefox/Zen Browser users seeking peak responsiveness, efficiency and memory management optimized for 4GB, 8GB and 16GB RAM systems.
 
@@ -16,7 +16,6 @@ A highly structured and comprehensive performance guide for Firefox/Zen Browser 
 | 🟡 | **Moderate** | Generally safe but may cause minor issues on some systems |
 | 🟠 | **Caution** | Use with care, test thoroughly, may break some functionality |
 | 🔴 | **Advanced** | Only for experienced users, significant trade-offs or risks |
-| ⚡ | **Essential** | Core settings that unlock performance improvements |
 | 🔋 | **Power** | Settings that may increase battery consumption/power usage |
 | 🐧 | **Linux** | Linux-specific optimizations |
 | 🪟 | **Windows** | Windows-specific optimizations |
@@ -87,7 +86,7 @@ Maximizes parallel connections and optimizes DNS/cache to speed up loading, espe
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
 | `network.http.max-connections` | `1200` | 🟢 | **Total simultaneous connections** Zen can make. Essential for multimedia-heavy browsing and many tabs. Default is usually 256. Higher values use more RAM but significantly improve loading speed for content-rich sites including YouTube. |
-| `network.http.max-persistent-connections-per-server` | `8` | 🟢 | **Keep-alive connections per host**. Improves connection reuse efficiency and reduces overhead when loading multiple resources from the same domain. Default is 6. |
+| `network.http.max-persistent-connections-per-server` | `8` | 🟢 | **Keep-alive connections per host**. Improves connection reuse efficiency and reduces overhead when loading multiple resources from the same domain. |
 | `network.http.max-urgent-start-excessive-connections-per-host` | `5` | 🟢 | **Extra connections for high-priority content** (videos, dynamic content, critical resources). Allows Zen to burst above normal limits for immediate user needs. |
 | `network.http.request.max-start-delay` | `5` | 🟢 | **Maximum delay before HTTP request dispatch**. Prevents excessive queuing delays by limiting how long requests wait before being sent to network stack. Lower values = faster response. |
 
@@ -108,7 +107,6 @@ Optimizes domain name resolution for faster page loads and reduced latency.
 | `network.dnsCacheExpiration` | `600` | 🟢 | **DNS cache timeout (10 minutes)**. Reduces redundant DNS lookups, decreases CPU/network overhead, and provides quicker domain resolution for revisited sites. |
 | `network.dnsCacheExpirationGracePeriod` | `120` | 🟢 | **Use expired DNS entries while refreshing**. Continue using cached DNS entries up to 2 minutes past expiration while fetching updates in background. Smooths out latency spikes. |
 | `network.dnsCacheEntries` | `10000` | 🟢 | **Number of DNS entries cached**. Dramatically reduces lookup latency during large browsing sessions. Default is typically 400. Higher values beneficial for heavy browsing. |
-| `network.dns.disableIPv6` | `true` | 🟡 | **Disable IPv6 DNS lookups**. Can speed up DNS resolution if your ISP has poor IPv6 implementation. Test this - some networks perform better with IPv6 enabled. |
 
 ### 3.4 TLS & Security Caching
 Optimizes secure connection establishment and resumption.
@@ -148,7 +146,7 @@ Controls how Zen stores and retrieves cached content optimized for different RAM
 #### For 16GB+ RAM Systems (Maximum Speed):
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
-| `browser.cache.disk.enable` | `false` | 🟡⚡ | **Disable disk cache (RAM only)**. Eliminates cache write operations for maximum speed. ⚠️ **Requires 16GB+ RAM**. All cached data lost on browser close. Note: This setting affects YouTube and content-heavy websites by eliminating I/O bottlenecks. |
+| `browser.cache.disk.enable` | `false` | 🟡⚡ | **Disable disk cache (RAM only)**. Eliminates cache write operations for maximum speed. ⚠️ **Requires 16GB+ RAM**. All cached data lost on browser close. Note: This setting affects content-heavy websites by eliminating I/O bottlenecks. |
 | `browser.cache.disk.capacity` | `0` | 🟢 | **Set disk cache size to 0** when disk cache is disabled. Must be used in conjunction with disk cache disable. |
 | `browser.cache.memory.capacity` | `131072` | 🟢 | **Memory cache size (128MB)** for 16GB+ systems. Aggressive caching for maximum performance. |
 
@@ -156,20 +154,20 @@ Controls how Zen stores and retrieves cached content optimized for different RAM
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
 | `browser.cache.disk.enable` | `true` | 🟢 | **Enable disk cache** for balanced RAM usage. Recommended for 8GB systems. |
-| `browser.cache.disk.capacity` | `2097152` | 🟢 | **Disk cache size (2GB)** for 8GB RAM systems. Balanced performance and storage usage. |
+| `browser.cache.disk.capacity` | `2097152` | 🟢 | **Disk cache size (2GB)** for 8GB RAM systems. Balanced performance and storage usage. (Optional) |
 | `browser.cache.memory.capacity` | `65536` | 🟢 | **Memory cache size (64MB)** for 8GB systems. Optimal balance for most users. |
 
 #### For 4GB RAM Systems (Conservative Settings):
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
 | `browser.cache.disk.enable` | `true` | 🟢 | **Enable disk cache** essential for low-RAM systems. |
-| `browser.cache.disk.capacity` | `1048576` | 🟢 | **Disk cache size (1GB)** for 4GB RAM systems. Conservative but functional. |
+| `browser.cache.disk.capacity` | `1048576` | 🟢 | **Disk cache size (1GB)** for 4GB RAM systems. Conservative but functional. (Optional) |
 | `browser.cache.memory.capacity` | `32768` | 🟢 | **Memory cache size (32MB)** for 4GB systems. Minimal RAM impact. |
 
 #### Universal Cache Settings:
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
-| `browser.cache.disk.smart_size.enabled` | `false` | 🟢 | **Disable dynamic cache size adjustment**. Prevents automatic cache size changes based on available disk space, ensuring consistent performance. |
+| `browser.cache.disk.smart_size.enabled` | `false` | 🟢 | **Disable dynamic cache size adjustment**. (Optional) Prevents automatic cache size changes based on available disk space, ensuring consistent performance. |
 | `browser.cache.memory.max_entry_size` | `32768` | 🟢 | **Maximum single cache entry (32MB)**. Allows caching of larger resources like high-resolution images and media files. Set to `-1` for unlimited. |
 | `browser.cache.disk.metadata_memory_limit` | `16384` | 🟢 | **Disk cache metadata memory pool (16MB)**. Size of RAM used to store metadata about disk cache entries for faster lookup. |
 | `browser.cache.max_shutdown_io_lag` | `100` | 🟢 | **Maximum shutdown I/O wait (100ms)**. Limits how long Zen waits during shutdown to flush cache operations to disk. |
@@ -182,7 +180,7 @@ Optimizes image loading, decoding, and memory management for visual content.
 | `image.mem.max_decoded_image_kb` | `512000` | 🟢 | **Maximum decoded image memory (500MB)**. Prevents excessive RAM usage from high-resolution images while allowing reasonable caching of decoded image data. |
 | `image.cache.size` | `10485760` | 🟢 | **Total image cache size (10MB)**. Memory allocated specifically for cached image data. Speeds up image-heavy pages and galleries. |
 | `image.mem.decode_bytes_at_a_time` | `65536` | 🟢 | **Image decode chunk size (64KB)**. Larger chunks = faster image decoding but higher temporary CPU usage. Balance between speed and responsiveness. |
-| `image.mem.shared.unmap.min_expiration_ms` | `120000` | 🟢 | **Minimum image memory unmap time (2 minutes)**. How long unused decoded image memory stays mapped before being released. Improves performance for image-heavy workflows. |
+| `image.mem.shared.unmap.min_expiration_ms` | `90000` | 🟢 | **Minimum image memory unmap time (1.5 minutes)**. How long unused decoded image memory stays mapped before being released. Improves performance for image-heavy workflows. |
 
 ### 4.4 Media Caching & Buffering (YouTube Optimized)
 Specialized caching for audio/video content to prevent rebuffering and improve streaming performance.
@@ -219,6 +217,7 @@ Controls browser session persistence and storage allocation. Note: dom.caches.en
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
 | `dom.storage.default_quota` | `20480` | 🟢 | **Local storage quota per origin (20MB)**. Reasonable limit prevents websites from consuming excessive storage while allowing functional web apps. |
+| `dom.storage.shadow_writes` | `true` | 🟢 | **Shadow Storage**. The "shadow writes" feature was part of a newer implementation (LSNG - Local Storage Next Generation) aiming to improve efficiency by avoiding writes directly to the legacy storage until necessary. It is enabled by default on Firefox but not on Zen (as of today), it is strongly recommended for best performance and stability. |
 | `browser.sessionstore.interval` | `60000` | 🟢 | **Session save interval (1 minute)**. Reduces frequency of session data writes to disk, improving I/O performance. Balance between crash recovery and performance. |
 | `browser.sessionhistory.max_total_viewers` | `10` | 🟢 | **Cached pages for back/forward navigation**. Number of previously visited pages kept in memory for instant back/forward navigation. Higher values use more RAM. |
 | `browser.sessionstore.max_tabs_undo` | `10` | 🟢 | **Recently closed tabs memory limit**. Number of closed tabs Zen remembers for "Undo Close Tab" feature. Helps control memory consumption. |
@@ -244,7 +243,7 @@ Optimizes how Zen processes and renders web content, with different presets for 
 |:--------|:------|:-----|:--------|
 | `content.notify.interval` | `50000` | 🟢 | **Content notification delay (0.05s)**. Faster content updates for high-RAM systems. More responsive but higher CPU usage. |
 | `content.max.tokenizing.time` | `2000000` | 🟢 | **Maximum uninterrupted parsing time (2s)**. Longer parsing for faster content processing on powerful systems. |
-| `content.switch.threshold` | `250000` | 🟢 | **UI responsiveness threshold (0.25s)**. Faster UI switching for high-performance systems. |
+| `content.switch.threshold` | `300000` | 🟢 | **UI responsiveness threshold (0.3s)**. Faster UI switching for high-performance systems. |
 
 #### For 8GB RAM Systems (Balanced Processing):
 | Setting | Value | Risk | Purpose |
@@ -258,7 +257,7 @@ Optimizes how Zen processes and renders web content, with different presets for 
 |:--------|:------|:-----|:--------|
 | `content.notify.interval` | `200000` | 🟢 | **Content notification delay (0.2s)**. Slower content updates to preserve RAM and CPU on constrained systems. |
 | `content.max.tokenizing.time` | `500000` | 🟢 | **Maximum uninterrupted parsing time (0.5s)**. Shorter parsing to maintain responsiveness on slower systems. |
-| `content.switch.threshold` | `750000` | 🟢 | **UI responsiveness threshold (0.75s)**. Longer threshold to prevent UI stuttering on low-RAM systems. |
+| `content.switch.threshold` | `700000` | 🟢 | **UI responsiveness threshold (0.7s)**. Longer threshold to prevent UI stuttering on low-RAM systems. |
 
 ### 5.2 Layout & Rendering Performance
 Controls how Zen handles page layout calculations and visual updates.
@@ -266,7 +265,7 @@ Controls how Zen handles page layout calculations and visual updates.
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
 | `layout.frame_rate` | `-1` | 🟢 | **Automatic frame rate detection**. Set to `-1` for automatic monitor sync (recommended), `240` for high-refresh displays, `60` for consistency, or `0` for uncapped. Leaving at `-1` allows optimal performance without forcing high refresh rates. |
-| `nglayout.initialpaint.delay` | `0` | 🟢 | **Initial paint delay**. Lowering nglayout.initialpaint.delay to 0 speeds up initial visual response, especially on broadband connections. Default was 250ms but the delay was changed to 5ms on desktop in Firefox 53. Setting to 0 provides immediate rendering. For users preferring stable initial render with fewer shifts, use higher values like 50-100ms. |
+| `nglayout.initialpaint.delay` | `5` | 🟢 | **Initial paint delay**. For users preferring stable initial render with fewer shifts, use higher values like 50-100ms, can be good for older system. |
 
 ### 5.3 Font & Text Rendering
 Optimizations for text rendering performance and quality.
@@ -334,8 +333,8 @@ Controls browser animations and visual feedback for optimal user experience.
 |:--------|:------|:-----|:--------|
 | `dom.element.animate.enabled` | `true` | 🟢 | **Enable Web Animations API**. Activates modern animation system that allows browser to optimize CSS/JS animations natively, providing smoother performance than legacy animation methods. |
 
-### 7.3 Scrolling Performance & Control
-Advanced scrolling optimizations for smooth page navigation - the perfect scrolling configuration based on extensive testing.
+### 7.3 Perfect Scrolling Performance
+Advanced scrolling optimizations for smooth page navigation - the (almost) perfect scrolling configuration based on extensive testing. No need to restart the browser to test it out. You won't believe how much I scrolled for you to have the best experience.
 
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
@@ -346,11 +345,8 @@ Advanced scrolling optimizations for smooth page navigation - the perfect scroll
 | `general.smoothScroll.stopDecelerationWeighting` | `1` | 🟢 | **Immediate scroll stopping**. Eliminates scroll momentum continuation when input stops, providing precise control over scroll ending. Perfect for accurate positioning. |
 | `general.smoothScroll.mouseWheel.durationMaxMS` | `150` | 🟢 | **Maximum scroll animation duration**. Faster scroll animation (150ms) provides responsive feeling without being jarring. |
 | `general.smoothScroll.mouseWheel.durationMinMS` | `50` | 🟢 | **Minimum scroll animation duration**. Prevents instantaneous scrolling while maintaining responsiveness for small scroll movements. |
-| `mousewheel.min_line_scroll_amount` | `18` | 🟢 | **Optimal scroll distance per wheel tick**. Tested value of 18 provides ideal balance between precision and coverage for most content types. |
+| `mousewheel.min_line_scroll_amount` | `18` | 🟢 | **Optimal scroll distance per wheel tick**. Tested value of 15 and 18 provides ideal balance between precision and coverage for most content types, adjust to your preference. |
 | `mousewheel.scroll_series_timeout` | `10` | 🟢 | **Scroll event grouping timeout (10ms)**. Groups rapid scroll events together for smoother animation and reduced CPU overhead during fast scrolling. |
-
-### 7.4 Input & Interaction Optimization
-Note: browser.tabs.remote.force-enable is already default and the norm, so this section is removed as requested.
 
 ---
 
@@ -397,7 +393,7 @@ Controls for modern video features and user experience enhancements.
 
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
-| `media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled` | `true` | 🟢 | **Auto-PiP when switching tabs**. Automatically activates Picture-in-Picture when switching away from video tabs, maintaining video visibility during multitasking. Popular feature for video consumption. |
+| `media.videocontrols.picture-in-picture.enable-when-switching-tabs.enabled` | `true` | 🟢 | **(Optional) Auto-PiP when switching tabs**. Automatically activates Picture-in-Picture when switching away from video tabs, maintaining video visibility during multitasking. Popular feature for video consumption. |
 
 ### 9.3 Platform-Specific Media Optimization
 Specialized settings for different operating systems' media capabilities.
@@ -451,7 +447,7 @@ Optimizations tailored for Windows operating system features and behaviors with 
 
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
-| `config.trim_on_minimize` | `true` | ⚡ | **Aggressive memory trimming on minimize**. When Zen is minimized, Windows aggressively frees memory and restores it on maximize. **Gaming optimization** - frees RAM for other applications when browser is minimized. Windows only. |
+| `config.trim_on_minimize` | `true` | 🟢 | **Aggressive memory trimming on minimize**. When Zen is minimized, Windows aggressively frees memory and restores it on maximize. **Gaming optimization** - frees RAM for other applications when browser is minimized. Windows only. |
 | `timer.auto_increase_timer_resolution` | `true` | 🟢 | **High-resolution Windows timer**. Temporarily increases system timer resolution to ~1ms precision when needed for animations and media. Improves smoothness with negligible CPU cost (default Windows timer is 15.6ms). |
 | `widget.windows.mica` | `false` | 🟢 | **Disable Windows 11 Mica effect**. When disabled, browser theme becomes darker. Combine with `widget.windows.mica.toplevel-backdrop = 3` for even darker appearance. Ideal for users wanting full dark theme. |
 | `widget.windows.mica.toplevel-backdrop` | `3` | 🟢 | **MicaAlt backdrop (darkest variant)**. `0` = Auto, `1` = Mica, `2` = Acrylic, `3` = MicaAlt (darkest). When Mica is disabled, this creates the darkest possible theme. |
