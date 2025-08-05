@@ -6,6 +6,8 @@ A highly structured and comprehensive performance guide for Firefox/Zen Browser 
 
 **🎯 Hardware Note:** If you have dual GPUs and experience laggy scrolling, set the Integrated GPU (Intel) as default for Zen in Windows Graphics Settings and NVIDIA Control Panel.
 
+## > [Featured on Reddit](https://www.reddit.com/r/zen_browser/comments/1l3y35d/zen_optimizations/)
+
 ---
 
 ## Risk Classification System
