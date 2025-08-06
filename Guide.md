@@ -224,6 +224,7 @@ Controls browser session persistence and storage allocation. Note: dom.caches.en
 | `browser.sessionhistory.max_total_viewers` | `10` | 🟢 | **Cached pages for back/forward navigation**. Number of previously visited pages kept in memory for instant back/forward navigation. Higher values use more RAM. |
 | `browser.sessionstore.max_tabs_undo` | `10` | 🟢 | **Recently closed tabs memory limit**. Number of closed tabs Zen remembers for "Undo Close Tab" feature. Helps control memory consumption. |
 | `browser.sessionstore.max_entries` | `10` | 🟢 | **Per-tab session history limit**. Number of back/forward history steps stored per tab. Reduces memory usage per tab for heavy browsing sessions. |
+| `browser.tabs.min_inactive_duration_before_unload` | `600000` | 🟢 | **Tab auto unloader**. Minimum time before auto unloading tabs. Already optimal. |
 
 ---
 
