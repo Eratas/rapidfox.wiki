@@ -509,23 +509,14 @@ Enhanced content consumption features in Zen Browser.
 
 ---
 
-## 13. External Tools & System Integration 🛠️
+### 13. AI Features &amp; Assistant Controls
 
-### 13.1 Privacy & Security Tools
-External applications that complement browser optimizations for enhanced privacy and security.
-
-**NextDNS - Advanced DNS Protection**: Cloud-based DNS service with intelligent ad/tracker blocking, malware protection, and geo-optimized routing. Provides faster DNS resolution than ISP defaults and reduces bandwidth from blocked content. Works seamlessly with browser optimizations, especially when `privacy.partition.network_state = false`.
-
-**Ghostery - Lightweight Privacy Protection**: Privacy-focused ad blocker optimized for performance over feature completeness. Lower memory usage than uBlock Origin on RAM-constrained systems, making it ideal for systems with less than 16GB RAM.
-
-**Consent-O-Matic - Cookie Consent Automation**: Automatically handles cookie consent banners by selecting privacy-friendly options. Unlike simple cookie blockers, actually responds to consent dialogs without breaking functionality, eliminating manual consent clicking and preventing layout shifts.
-
-### 13.2 System Optimization Tools
-Windows utilities that enhance overall system performance for better browser experience.
-
-**Quick CPU - Advanced Power Management**: Provides granular control over CPU frequency scaling, power states, and performance profiles. Prevents CPU throttling during intensive browsing sessions. Configure performance governor during browsing with frequency scaling during idle.
-
-**MemReduct - Intelligent Memory Management**: Real-time memory optimization with aggressive trimming capabilities. Frees unused memory during intensive browsing sessions. Most beneficial on systems with 8-16GB RAM during heavy multitasking. Set conservative auto-cleaning thresholds to avoid performance hiccups.
+Setting | Value | Risk | Purpose
+-- | -- | -- | --
+browser.ml.chat.enabled | false | 🟢 | Disables built-in AI chat/assistant integration. Removes any background processes related to AI-driven helpers within the browser.
+browser.search.suggest.enabled | false | 🟢 | Turns off live search suggestions. Prevents sending keystrokes to search engines while typing, reducing network calls and improving privacy.
+browser.urlbar.suggest.searches | false | 🟢 | Disables search query suggestions in the address bar. Stops external calls for autocomplete suggestions, keeping input fully local until executed.
+browser.findBar.suggest.enabled | false | 🟢 | Removes AI/contextual suggestions in Find-in-Page. Ensures search inside the page remains exact-match only, without predictive elements.
 
 ---
 
@@ -1059,7 +1050,7 @@ user_pref("dom.element.animate.enabled", true);
 - **GPU Status**: `about:gpu` - Verify hardware acceleration status
 - **Configuration**: `about:support` - Confirm all settings are applied
 
-### Troubleshooting
+### [Troubleshooting](https://github.com/Eratas/rapidfox/wiki/Maintenance,-Diagnostics-&-Troubleshooting)
 - **High Memory Usage**: Reduce cache sizes by 50% in your configuration
 - **Slow Performance**: Check if GPU acceleration is working in `about:gpu`
 - **Website Issues**: Temporarily disable tracking protection for problematic sites
@@ -1067,8 +1058,8 @@ user_pref("dom.element.animate.enabled", true);
 
 ### Expected Performance Improvements
 - **4GB Systems**: 15-25% improvement in page load times, better memory management
-- **8GB Systems**: 30-40% improvement in overall responsiveness and multimedia performance
-- **16GB+ Systems**: 40-50% improvement with aggressive caching and maximum parallelization
+- **8GB Systems**: 20-40% improvement in overall responsiveness and multimedia performance
+- **16GB+ Systems**: 25-40% improvement with aggressive caching and maximum parallelization
 - **No GPU Systems**: 20-30% improvement through optimized software rendering
 
 ---
