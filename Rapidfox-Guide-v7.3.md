@@ -23,24 +23,6 @@ A structured, compact, and precise performance guide for Firefox/Zen Browser, ta
 
 ---
 
-1. [Core Principles & Prerequisites](#1-core-principles-prerequisites)
-2. [Profile Preparation](#2-profile-preparation)
-3. [Network Performance 🌐](#3-network-performance)
-4. [Memory & Caching 🧠](#4-memory-caching)
-5. [JavaScript & Content ⚙️](#5-javascript-content)
-6. [GPU & Rendering 🖼️](#6-gpu-rendering)
-7. [UI Responsiveness 🎯](#7-ui-responsiveness)
-8. [Processes & Tabs 🧵](#8-processes-tabs)
-9. [Media & Codecs 🎥](#9-media-codecs)
-10. [Security & Privacy 🔒](#10-security-privacy)
-11. [Platform-Specific 💻](#11-platform-specific)
-12. [Zen-Exclusive Features 🦊](#12-zen-exclusive-features)
-13. [AI Tools & Automation 🤖](#13-ai-tools-automation)
-14. [User.js Setup](#14-userjs-setup)
-15. [Post-Optimization Maintenance](#post-optimization-maintenance)
-
----
-
 ## 1. Core Principles & Prerequisites
 
 ### Performance Philosophy
