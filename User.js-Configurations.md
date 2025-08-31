@@ -108,8 +108,8 @@ user_pref("media.videocontrols.picture-in-picture.enable-when-switching-tabs.ena
 user_pref("media.ffmpeg.vaapi.enabled", true);
 
 // 10. Security & Privacy
-user_pref("privacy.trackingprotection.enabled", true);
-user_pref("privacy.query_stripping.enabled", true);
+user_pref("privacy.trackingprotection.enabled", false);
+user_pref("privacy.query_stripping.enabled", false);
 user_pref("privacy.query_stripping.enabled.pbmode", true);
 user_pref("network.http.referer.XOriginPolicy", 0);
 user_pref("network.http.referer.XOriginTrimmingPolicy", 0);
@@ -236,8 +236,8 @@ user_pref("media.videocontrols.picture-in-picture.enable-when-switching-tabs.ena
 user_pref("media.ffmpeg.vaapi.enabled", true);
 
 // 10. Security & Privacy
-user_pref("privacy.trackingprotection.enabled", true);
-user_pref("privacy.query_stripping.enabled", true);
+user_pref("privacy.trackingprotection.enabled", false);
+user_pref("privacy.query_stripping.enabled", false);
 user_pref("privacy.query_stripping.enabled.pbmode", true);
 user_pref("network.http.referer.XOriginPolicy", 0);
 user_pref("network.http.referer.XOriginTrimmingPolicy", 0);
@@ -364,8 +364,8 @@ user_pref("media.videocontrols.picture-in-picture.enable-when-switching-tabs.ena
 user_pref("media.ffmpeg.vaapi.enabled", true);
 
 // 10. Security & Privacy
-user_pref("privacy.trackingprotection.enabled", true);
-user_pref("privacy.query_stripping.enabled", true);
+user_pref("privacy.trackingprotection.enabled", false);
+user_pref("privacy.query_stripping.enabled", false);
 user_pref("privacy.query_stripping.enabled.pbmode", true);
 user_pref("network.http.referer.XOriginPolicy", 0);
 user_pref("network.http.referer.XOriginTrimmingPolicy", 0);
@@ -492,8 +492,8 @@ user_pref("media.videocontrols.picture-in-picture.enable-when-switching-tabs.ena
 user_pref("media.ffmpeg.vaapi.enabled", true);
 
 // 10. Security & Privacy
-user_pref("privacy.trackingprotection.enabled", true);
-user_pref("privacy.query_stripping.enabled", true);
+user_pref("privacy.trackingprotection.enabled", false);
+user_pref("privacy.query_stripping.enabled", false);
 user_pref("privacy.query_stripping.enabled.pbmode", true);
 user_pref("network.http.referer.XOriginPolicy", 0);
 user_pref("network.http.referer.XOriginTrimmingPolicy", 0);
