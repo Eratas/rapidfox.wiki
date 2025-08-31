@@ -1,1 +1,0 @@
-### Please select a Guide section in the Sidebar on the right.
