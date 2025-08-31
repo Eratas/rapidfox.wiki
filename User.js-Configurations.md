@@ -1,6 +1,8 @@
-These user.js presets are engineered for Zen/Firefox, optimized for various hardware tiers and operating systems (Windows/PC, Linux, macOS). Each preset includes all preferences from the RapidFox guide, adjusted logically for the target system (e.g., conservative for low-end, aggressive for ultra, software fallbacks for no-GPU). Risky (🔴) settings like `fission.autostart` are excluded to ensure stability. Place the chosen user.js file in your profile folder (`about:support → Open Profile Folder`) and restart the browser to activate.
+These user.js presets are engineered for Zen/Firefox, optimized for various hardware tiers and operating systems (Windows/PC, Linux, macOS). Each preset includes all preferences from the RapidFox guide, adjusted logically for the target system (e.g., conservative for low-end, aggressive for ultra, software fallbacks for no-GPU). Risky (🔴) settings like `fission.autostart` are excluded to ensure stability.
 
-**Important**: Review the full [RapidFox Optimization Guide](https://github.com/Eratas/rapidfox/wiki) to customize risky or optional settings (e.g., visual themes like gradients, Mica, or accent colors) and adapt to your specific needs. Platform-specific preferences are included in all presets but only activate on the relevant OS.
+Place the chosen user.js file in your profile folder (`about:support → Open Profile Folder`) and restart the browser to activate. [Maintenance](https://github.com/Eratas/rapidfox/wiki/Maintenance,-Diagnostics-&-Troubleshooting) are also good practice.
+
+**Important**: Review the full RapidFox Guide to customize risky or optional settings (e.g., visual themes like gradients, Mica, or accent colors) and adapt to your specific needs. Platform-specific preferences are included in all presets but only activate on the relevant OS.
 
 ---
 
