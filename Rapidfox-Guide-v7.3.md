@@ -417,9 +417,9 @@ Modern privacy features that block trackers while maintaining performance and co
 
 | Setting | Value | Risk | Purpose |
 |:--------|:------|:-----|:--------|
-| `privacy.trackingprotection.enabled` | `true` | 🟢 | **Enable Firefox tracking protection**. Activates built-in tracker blocking system that identifies and blocks known tracking domains and scripts. |
-| `privacy.query_stripping.enabled` | `true` | 🟢 | **Strip tracking parameters from URLs**. Automatically removes tracking query strings (utm_source, fbclid, etc.) during navigation, making shared links cleaner and improving privacy. |
-| `privacy.query_stripping.enabled.pbmode` | `true` | 🟢 | **Strip tracking parameters in Private Browsing**. Extends query parameter stripping to Private Browsing mode for enhanced privacy during sensitive browsing sessions. |
+| `privacy.trackingprotection.enabled` | `false` | 🟡 | **Enable Firefox tracking protection**. Activates built-in tracker blocking system that identifies and blocks known tracking domains and scripts. Can break some sites (affects <5% of sites, based on Mozilla’s telemetry and user reports). |
+| `privacy.query_stripping.enabled` | `true` | 🟡 | **Strip tracking parameters from URLs**. Automatically removes tracking query strings (utm_source, fbclid, etc.) during navigation, making shared links cleaner and improving privacy. |
+| `privacy.query_stripping.enabled.pbmode` | `true` | 🟡 | **Strip tracking parameters in Private Browsing**. Extends query parameter stripping to Private Browsing mode for enhanced privacy during sensitive browsing sessions. |
 
 ### 10.2 Referrer Policy & Cross-Site Controls
 Advanced privacy controls that prioritize compatibility and performance over strict privacy to prevent website breakage.
