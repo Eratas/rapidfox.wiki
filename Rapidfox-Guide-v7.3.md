@@ -1,4 +1,4 @@
-# ⚡ RapidFox: Zen / Firefox Optimization Guide (v7.2)
+# ⚡ RapidFox: Zen / Firefox Optimization Guide
 
 A structured, compact, and precise performance guide for Firefox/Zen Browser, targeting maximum responsiveness, efficient resource usage, and smooth multimedia performance across **4GB, 8GB, and 16GB+ RAM systems**.
 
@@ -37,7 +37,7 @@ A structured, compact, and precise performance guide for Firefox/Zen Browser, ta
 12. [Zen-Exclusive Features 🦊](#12-zen-exclusive-features)
 13. [AI Tools & Automation 🤖](#13-ai-tools-automation)
 14. [User.js Setup](#14-userjs-setup)
-15. [Maintenance & Troubleshooting 🔧](#15-maintenance-troubleshooting)
+15. [Post-Optimization Maintenance](#post-optimization-maintenance)
 
 ---
 
