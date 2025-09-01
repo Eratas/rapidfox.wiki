@@ -41,6 +41,8 @@ Zen/Firefox prioritize correctness and security over raw speed. With tuning, per
 ### Content-Heavy Website Performance
 These optimizations significantly improve performance on multimedia-heavy content by optimizing media caching, GPU acceleration and connection management. Settings are continuously evolving as Zen developers improve the browser over time.
 
+### [You can install presets here.](https://github.com/Eratas/rapidfox/wiki/Rapidfox-Guide-v7.3#14-userjs-setup)
+
 ---
 
 ## 2. Profile Preparation
