@@ -62,6 +62,20 @@ Solutions for problems that may arise after applying optimizations.
 3. Check if site requires specific codecs or WebGL functionality
 4. Test with a clean profile to isolate the problematic setting
 
+
+The likely culprits are settings in the GPU & Rendering section, particularly those related to WebRender or hardware acceleration or maybe you did not set Zen with any GPU in windows graphic settings or maybe NVIDIA control panel.
+
+The following preferences in the GPU & Rendering section could cause display issues (blank pages, flickering, or rendering artifacts) on some Google services (like Google Docs, Maps) due to GPU or driver incompatibilities:
+
+* gfx.webrender.all: Enable webrender everywhere.
+* gfx.webrender.enabled: Enables WebRender explicitly, potentially causing issues on unsupported hardware.
+* gfx.webrender.software: Disables hardware acceleration in the No GPU preset, but if misconfigured or paired with incompatible drivers, it can lead to rendering failures.
+* dom.webgpu.enabled: Enables WebGPU, which some Google services may not fully support or may conflict with specific hardware.
+
+These settings can occasionally trigger issues on specific hardware configurations (outdated drivers, very old or obscure GPUs or low-end integrated graphics).
+
+Ah! you could also try disabling privacy.trackingprotection.enabled temporarily, as strict tracking protection can sometimes interfere with Google’s scripts.
+
 ---
 
 ## Conclusion
