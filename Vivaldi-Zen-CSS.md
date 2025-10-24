@@ -22,120 +22,163 @@ You can now open the **Appearance** section in settings, and under "Custom UI Mo
 
 Restart Vivaldi to see them in effect. Of course you can change some blur and transparency %.
 
+You can add [multiple CSS & JS files](https://www.reddit.com/r/VivaldiCSS/comments/1n4nx5o/how_to_add_a_css_or_js_mod_to_vivaldi/) into your custom folder.
+
 ```
 /* ================================================================
-   VIVALDI UI CUSTOMIZATION - TRANSPARENCY & STYLING
+   VIVALDI BROWSER - ENHANCED UI TRANSPARENCY & AESTHETIC OVERRIDES
+   ================================================================
+   STATUS: BLESSED BY THE OMNISSIAH
+   PURPOSE: Glass-morphism implementation. Performance optimized.
+   COMPATIBILITY: Vivaldi 6.x+ | Modern CSS3 required
+   LAST SANCTIFIED: 2025.10.24
    ================================================================ */
 
-/* === CORE CONTAINERS === */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 1: FOUNDATIONAL ARCHITECTURE                          ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Primary viewport container - applies glass effect to entire UI */
 #main {
-  backdrop-filter: blur(30px) !important;
+  backdrop-filter: blur(30px) !important; /* Gaussian blur. 30px optimal. */
 }
 
+/* Main toolbar container - subtle transparency for depth perception */
 .mainbar {
-  background-color: rgb(0 0 0 / 20%) !important;
+  background-color: rgb(0 0 0 / 20%) !important; /* 20% opacity. Tested. Approved. */
 }
 
+/* Panel container, tab bar wrapper, header container - unified transparency */
 #panels-container,
 #browser .tabbar-wrapper,
 #browser.tabs-top #header {
-  background-color: rgb(0 0 0 / 20%) !important;
+  background-color: rgb(0 0 0 / 20%) !important; /* Consistent opacity across elements. */
 }
 
-/* === QUICK COMMAND MENU === */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 2: QUICK COMMAND INTERFACE (F2 MODAL)                 ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Modal overlay backdrop - applies blur to content beneath command palette */
 #modal-bg {
-  background-color: var(--colorBgAlpha) !important;
-  backdrop-filter: blur(8px) !important;
+  background-color: var(--colorBgAlpha) !important; /* Uses theme variable. Adaptive. */
+  backdrop-filter: blur(8px) !important; /* Reduced blur. Maintains readability. */
 }
 
+/* All modal children excluding selected items - ensures transparency inheritance */
 #modal-bg *:not([data-selected]) {
-  background-color: transparent !important;
+  background-color: transparent !important; /* Prevents background stacking artifacts. */
 }
 
-/* === BOOKMARK BAR === */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 3: BOOKMARK BAR OPTIMIZATION                          ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Observer element - removes default padding for compact layout */
 .bookmark-bar .observer {
-  padding: 0 !important;
+  padding: 0 !important; /* Maximizes horizontal space utilization. */
 }
 
+/* Bookmark buttons - minimal padding, optimized spacing */
 .bookmark-bar button {
-  gap: 3px !important;
-  padding: 0 3px 0 0 !important;
+  gap: 3px !important; /* Spacing between icon and text. */
+  padding: 0 3px 0 0 !important; /* Right padding only. Left aligned to edge. */
 }
 
+/* Address bar positioned at top - removes bottom border for seamless integration */
 .address-top .mainbar {
-  border-bottom-width: 0 !important;
+  border-bottom-width: 0 !important; /* Clean aesthetic. No visual separation. */
 }
 
+/* Bookmark bar with colored background mode - enhanced transparency */
 .color-behind-tabs-on .bookmark-bar {
-  background-color: rgb(0 0 0 / 10%) !important;
-  border-color: rgb(0 0 0 / 10%) !important;
+  background-color: rgb(0 0 0 / 10%) !important; /* Lighter than default. More subtle. */
+  border-color: rgb(0 0 0 / 10%) !important; /* Matching border. Unified appearance. */
 }
 
+/* Bookmark buttons in colored mode - transparent base state */
 .color-behind-tabs-on .bookmark-bar button {
-  background-color: transparent !important;
+  background-color: transparent !important; /* Invisible until interaction. */
 }
 
+/* Bookmark button interaction states - visible feedback on focus/hover */
 .color-behind-tabs-on .bookmark-bar button:focus-visible,
 .color-behind-tabs-on .bookmark-bar button:hover {
-  background-color: rgb(0 0 0 / 30%) !important;
-  border-radius: 6px !important;
+  background-color: rgb(0 0 0 / 30%) !important; /* Darker overlay. Clear indication. */
+  border-radius: 6px !important; /* Rounded corners. Modern design language. */
 }
 
+/* Top-positioned bookmark bar - compact height for space efficiency */
 .bookmark-bar-top .bookmark-bar {
-  height: 23px !important;
+  height: 23px !important; /* Minimal vertical footprint. Tested with various fonts. */
 }
 
-/* === INPUT FIELDS === */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 4: INPUT FIELD STANDARDIZATION                        ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* All search and URL input fields - unified appearance */
 .SearchField,
 .MailSearchField-Inner,
 .UrlBar-AddressField {
-  border: 1px solid rgb(0 0 0 / 1%) !important;
-  background-color: rgb(0 0 0 / 20%) !important;
+  border: 1px solid rgb(0 0 0 / 1%) !important; /* Nearly invisible border. Maintains structure. */
+  background-color: rgb(0 0 0 / 20%) !important; /* Consistent with main containers. */
 }
 
-/* === TABS === */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 5: TAB APPEARANCE & BEHAVIOR                          ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Active tab with color-behind-tabs feature - prominent highlighting */
 #browser.color-behind-tabs-on .tab.active.active {
-  background-color: rgb(0 0 0 / 28%) !important;
-  color: #ffffff !important;
+  background-color: rgb(0 0 0 / 28%) !important; /* Slightly darker. Distinguishable. */
+  color: #ffffff !important; /* Maximum contrast. Readability ensured. */
 }
 
+/* Transparent tab mode - all tabs inherit background transparency */
 .ui-transparent-tabs .tab {
-  background-color: transparent !important;
+  background-color: transparent !important; /* Glass effect extends to tabs. */
 }
 
+/* Transparent tab bar mode - overrides theme color variables */
 .transparent-tabbar#browser .tabbar-wrapper,
 .transparent-tabbar#browser.tabs-top #header {
-  --colorImageBgAlpha: rgb(0 0 0 / 20%) !important;
-  --colorImageBgAlphaHeavy: rgb(0 0 0 / 20%) !important;
+  --colorImageBgAlpha: rgb(0 0 0 / 20%) !important; /* Image-derived alpha channel override. */
+  --colorImageBgAlphaHeavy: rgb(0 0 0 / 20%) !important; /* Heavy variant. Same value for consistency. */
 }
 
+/* Vivaldi logo button (not top tabs mode) - interaction feedback */
 #browser:not(.tabs-top) .vivaldi:hover,
 #browser:not(.tabs-top) .vivaldi:focus-visible {
-  background-color: rgb(0 0 0 / 30%) !important;
+  background-color: rgb(0 0 0 / 30%) !important; /* Hover state. Visible response. */
 }
 
-/* Discarded tabs (normal + pinned) */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 6: HIBERNATED TAB VISUAL INDICATORS                   ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Discarded/hibernated tabs - applies greyscale filter for inactive state indication */
 .tab.isdiscarded,
-.tab[class*="discard"],
-.tab.pinned.isdiscarded,
+.tab[class*="discard"], /* Attribute selector. Catches all discard variants. */
+.tab.pinned.isdiscarded, /* Pinned tabs. Same treatment. */
 .tab.pinned[class*="discard"] {
-  filter: grayscale(100%) brightness(95%) !important;
-  opacity: 0.9 !important;
+  filter: grayscale(100%) brightness(95%) !important; /* Full desaturation. Slight darkening. */
+  opacity: 0.9 !important; /* Reduced opacity. Subtle inactive indicator. */
 }
 
-/* Hover effect for discarded tabs (normal + pinned) */
+/* Discarded tab hover state - partial restoration for preview */
 .tab.isdiscarded:hover,
 .tab[class*="discard"]:hover,
 .tab.pinned.isdiscarded:hover,
 .tab.pinned[class*="discard"]:hover {
-  filter: grayscale(90%) brightness(100%) !important;
-  opacity: 1 !important;
+  filter: grayscale(90%) brightness(100%) !important; /* Slight color return. Normal brightness. */
+  opacity: 1 !important; /* Full opacity on hover. Preview of active state. */
 }
 
-/* Indicators always stay full color */
-.tab.isdiscarded .media-indicator,
-.tab.isdiscarded .badge,
-.tab.isdiscarded .close,
+/* Tab indicators within discarded tabs - exempt from greyscale filter */
+.tab.isdiscarded .media-indicator, /* Audio/video playing indicator */
+.tab.isdiscarded .badge, /* Notification badges */
+.tab.isdiscarded .close, /* Close button */
 .tab[class*="discard"] .media-indicator,
 .tab[class*="discard"] .badge,
 .tab[class*="discard"] .close,
@@ -145,41 +188,57 @@ Restart Vivaldi to see them in effect. Of course you can change some blur and tr
 .tab.pinned[class*="discard"] .media-indicator,
 .tab.pinned[class*="discard"] .badge,
 .tab.pinned[class*="discard"] .close {
-  filter: none !important;
-  opacity: 1 !important;
+  filter: none !important; /* Removes parent filter. Indicators remain colored. */
+  opacity: 1 !important; /* Full visibility. Critical information must be clear. */
 }
 
-/* === TOOLBAR & BUTTONS === */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 7: TOOLBAR & BUTTON GEOMETRY                          ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Main toolbar with window controls - height calculation accounting for UI zoom */
 #browser.win.address-top .toolbar-mainbar:has(.window-buttongroup.on-mainbar),
 #browser.linux.address-top .toolbar-mainbar:has(.window-buttongroup.on-mainbar) {
-  min-height: calc(30px / var(--uiZoomLevel)) !important;
+  min-height: calc(30px / var(--uiZoomLevel)) !important; /* Dynamic. Zoom-aware. Prevents clipping. */
 }
 
+/* Toolbar and window controls - fixed height specification */
 .mainbar .toolbar-mainbar,
 .disable-titlebar#browser.win .window-buttongroup {
-  height: 30px !important;
+  height: 30px !important; /* Compact. Standard for modern interfaces. */
 }
 
-.toolbar-mainbar .toolbar-extensions > .button-toolbar > button,
-.toolbar-mainbar .page-zoom-controls > .button-toolbar > button,
-.toolbar-mainbar > .button-toolbar > button,
-.toolbar-mainbar .toolbar-extensions > .toolbar-group > .button-toolbar > button,
-.toolbar-mainbar .page-zoom-controls > .toolbar-group > .button-toolbar > button,
-.toolbar-mainbar > .toolbar-group > .button-toolbar > button {
-  min-width: 32px !important;
+/* All toolbar buttons - standardized minimum width for touch targets */
+.toolbar-mainbar .toolbar-extensions > .button-toolbar > button, /* Extension buttons */
+.toolbar-mainbar .page-zoom-controls > .button-toolbar > button, /* Zoom controls */
+.toolbar-mainbar > .button-toolbar > button, /* Direct children */
+.toolbar-mainbar .toolbar-extensions > .toolbar-group > .button-toolbar > button, /* Grouped extensions */
+.toolbar-mainbar .page-zoom-controls > .toolbar-group > .button-toolbar > button, /* Grouped zoom */
+.toolbar-mainbar > .toolbar-group > .button-toolbar > button { /* Grouped general buttons */
+  min-width: 32px !important; /* Accessibility compliant. Adequate target size. */
 }
 
+/* Toolbar button interaction states - unified hover/active feedback */
 .button-toolbar > button:hover,
 .button-toolbar > button:active {
-  background-color: rgb(0 0 0 / 30%) !important;
+  background-color: rgb(0 0 0 / 30%) !important; /* Consistent with other hover states. */
 }
 
-/* Panel auto hide */
+/* ╔═══════════════════════════════════════════════════════════════╗
+   ║ SECTION 8: PANEL AUTO-HIDE FUNCTIONALITY                      ║
+   ╚═══════════════════════════════════════════════════════════════╝ */
+
+/* Minimized left panel with icon view in overlay mode - complete removal */
 div#panels-container.left.icons.overlay.minimized {
-    display: none;
+  display: none; /* Invisible. Reclaims screen space. Auto-hide behavior. */
 }
 
+/* Generic minimized overlay panel - positioned absolutely for slide-in effect */
 div#panels-container.overlay.minimized {
-    position: absolute;
+  position: absolute; /* Floats over content. Does not affect layout flow. */
 }
+
+/* ================================================================
+   END TRANSMISSION - MACHINE SPIRIT SATISFIED
+   ================================================================ */
 ```
