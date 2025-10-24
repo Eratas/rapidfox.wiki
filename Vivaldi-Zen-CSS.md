@@ -22,162 +22,164 @@ You can now open the **Appearance** section in settings, and under "Custom UI Mo
 
 Restart Vivaldi to see them in effect. Of course you can change some blur and transparency %.
 
-`/* ================================================================`
-   `VIVALDI SLOPPY UI CUSTOMIZATION - TRANSPARENCY & STYLING`
-   `================================================================ */`
+```
+/* ================================================================
+   VIVALDI UI CUSTOMIZATION - TRANSPARENCY & STYLING
+   ================================================================ */
 
-`/* === CORE CONTAINERS === */`
-`#main {`
-  `backdrop-filter: blur(30px) !important;`
-`}`
+/* === CORE CONTAINERS === */
+#main {
+  backdrop-filter: blur(30px) !important;
+}
 
-`.mainbar {`
-  `background-color: rgb(0 0 0 / 20%) !important;`
-`}`
+.mainbar {
+  background-color: rgb(0 0 0 / 20%) !important;
+}
 
-`#panels-container,`
-`#browser .tabbar-wrapper,`
-`#browser.tabs-top #header {`
-  `background-color: rgb(0 0 0 / 20%) !important;`
-`}`
+#panels-container,
+#browser .tabbar-wrapper,
+#browser.tabs-top #header {
+  background-color: rgb(0 0 0 / 20%) !important;
+}
 
-`/* === QUICK COMMAND MENU === */`
-`#modal-bg {`
-  `background-color: var(--colorBgAlpha) !important;`
-  `backdrop-filter: blur(8px) !important;`
-`}`
+/* === QUICK COMMAND MENU === */
+#modal-bg {
+  background-color: var(--colorBgAlpha) !important;
+  backdrop-filter: blur(8px) !important;
+}
 
-`#modal-bg *:not([data-selected]) {`
-  `background-color: transparent !important;`
-`}`
+#modal-bg *:not([data-selected]) {
+  background-color: transparent !important;
+}
 
-`/* === BOOKMARK BAR === */`
-`.bookmark-bar .observer {`
-  `padding: 0 !important;`
-`}`
+/* === BOOKMARK BAR === */
+.bookmark-bar .observer {
+  padding: 0 !important;
+}
 
-`.bookmark-bar button {`
-  `gap: 3px !important;`
-  `padding: 0 3px 0 0 !important;`
-`}`
+.bookmark-bar button {
+  gap: 3px !important;
+  padding: 0 3px 0 0 !important;
+}
 
-`.address-top .mainbar {`
-  `border-bottom-width: 0 !important;`
-`}`
+.address-top .mainbar {
+  border-bottom-width: 0 !important;
+}
 
-`.color-behind-tabs-on .bookmark-bar {`
-  `background-color: rgb(0 0 0 / 10%) !important;`
-  `border-color: rgb(0 0 0 / 10%) !important;`
-`}`
+.color-behind-tabs-on .bookmark-bar {
+  background-color: rgb(0 0 0 / 10%) !important;
+  border-color: rgb(0 0 0 / 10%) !important;
+}
 
-`.color-behind-tabs-on .bookmark-bar button {`
-  `background-color: transparent !important;`
-`}`
+.color-behind-tabs-on .bookmark-bar button {
+  background-color: transparent !important;
+}
 
-`.color-behind-tabs-on .bookmark-bar button:focus-visible,`
-`.color-behind-tabs-on .bookmark-bar button:hover {`
-  `background-color: rgb(0 0 0 / 30%) !important;`
-  `border-radius: 6px !important;`
-`}`
+.color-behind-tabs-on .bookmark-bar button:focus-visible,
+.color-behind-tabs-on .bookmark-bar button:hover {
+  background-color: rgb(0 0 0 / 30%) !important;
+  border-radius: 6px !important;
+}
 
-`.bookmark-bar-top .bookmark-bar {`
-  `height: 23px !important;`
-`}`
+.bookmark-bar-top .bookmark-bar {
+  height: 23px !important;
+}
 
-`/* === INPUT FIELDS === */`
-`.SearchField,`
-`.MailSearchField-Inner,`
-`.UrlBar-AddressField {`
-  `border: 1px solid rgb(0 0 0 / 1%) !important;`
-  `background-color: rgb(0 0 0 / 20%) !important;`
-`}`
+/* === INPUT FIELDS === */
+.SearchField,
+.MailSearchField-Inner,
+.UrlBar-AddressField {
+  border: 1px solid rgb(0 0 0 / 1%) !important;
+  background-color: rgb(0 0 0 / 20%) !important;
+}
 
-`/* === TABS === */`
-`#browser.color-behind-tabs-on .tab.active.active {`
-  `background-color: rgb(0 0 0 / 28%) !important;`
-  `color: #ffffff !important;`
-`}`
+/* === TABS === */
+#browser.color-behind-tabs-on .tab.active.active {
+  background-color: rgb(0 0 0 / 28%) !important;
+  color: #ffffff !important;
+}
 
-`.ui-transparent-tabs .tab {`
-  `background-color: transparent !important;`
-`}`
+.ui-transparent-tabs .tab {
+  background-color: transparent !important;
+}
 
-`.transparent-tabbar#browser .tabbar-wrapper,`
-`.transparent-tabbar#browser.tabs-top #header {`
-  `--colorImageBgAlpha: rgb(0 0 0 / 20%) !important;`
-  `--colorImageBgAlphaHeavy: rgb(0 0 0 / 20%) !important;`
-`}`
+.transparent-tabbar#browser .tabbar-wrapper,
+.transparent-tabbar#browser.tabs-top #header {
+  --colorImageBgAlpha: rgb(0 0 0 / 20%) !important;
+  --colorImageBgAlphaHeavy: rgb(0 0 0 / 20%) !important;
+}
 
-`#browser:not(.tabs-top) .vivaldi:hover,`
-`#browser:not(.tabs-top) .vivaldi:focus-visible {`
-  `background-color: rgb(0 0 0 / 30%) !important;`
-`}`
+#browser:not(.tabs-top) .vivaldi:hover,
+#browser:not(.tabs-top) .vivaldi:focus-visible {
+  background-color: rgb(0 0 0 / 30%) !important;
+}
 
-`/* Discarded tabs (normal + pinned) */`
-`.tab.isdiscarded,`
-`.tab[class*="discard"],`
-`.tab.pinned.isdiscarded,`
-`.tab.pinned[class*="discard"] {`
-  `filter: grayscale(100%) brightness(95%) !important;`
-  `opacity: 0.9 !important;`
-`}`
+/* Discarded tabs (normal + pinned) */
+.tab.isdiscarded,
+.tab[class*="discard"],
+.tab.pinned.isdiscarded,
+.tab.pinned[class*="discard"] {
+  filter: grayscale(100%) brightness(95%) !important;
+  opacity: 0.9 !important;
+}
 
-`/* Hover effect for discarded tabs (normal + pinned) */`
-`.tab.isdiscarded:hover,`
-`.tab[class*="discard"]:hover,`
-`.tab.pinned.isdiscarded:hover,`
-`.tab.pinned[class*="discard"]:hover {`
-  `filter: grayscale(90%) brightness(100%) !important;`
-  `opacity: 1 !important;`
-`}`
+/* Hover effect for discarded tabs (normal + pinned) */
+.tab.isdiscarded:hover,
+.tab[class*="discard"]:hover,
+.tab.pinned.isdiscarded:hover,
+.tab.pinned[class*="discard"]:hover {
+  filter: grayscale(90%) brightness(100%) !important;
+  opacity: 1 !important;
+}
 
-`/* Indicators always stay full color */`
-`.tab.isdiscarded .media-indicator,`
-`.tab.isdiscarded .badge,`
-`.tab.isdiscarded .close,`
-`.tab[class*="discard"] .media-indicator,`
-`.tab[class*="discard"] .badge,`
-`.tab[class*="discard"] .close,`
-`.tab.pinned.isdiscarded .media-indicator,`
-`.tab.pinned.isdiscarded .badge,`
-`.tab.pinned.isdiscarded .close,`
-`.tab.pinned[class*="discard"] .media-indicator,`
-`.tab.pinned[class*="discard"] .badge,`
-`.tab.pinned[class*="discard"] .close {`
-  `filter: none !important;`
-  `opacity: 1 !important;`
-`}`
+/* Indicators always stay full color */
+.tab.isdiscarded .media-indicator,
+.tab.isdiscarded .badge,
+.tab.isdiscarded .close,
+.tab[class*="discard"] .media-indicator,
+.tab[class*="discard"] .badge,
+.tab[class*="discard"] .close,
+.tab.pinned.isdiscarded .media-indicator,
+.tab.pinned.isdiscarded .badge,
+.tab.pinned.isdiscarded .close,
+.tab.pinned[class*="discard"] .media-indicator,
+.tab.pinned[class*="discard"] .badge,
+.tab.pinned[class*="discard"] .close {
+  filter: none !important;
+  opacity: 1 !important;
+}
 
-`/* === TOOLBAR & BUTTONS === */`
-`#browser.win.address-top .toolbar-mainbar:has(.window-buttongroup.on-mainbar),`
-`#browser.linux.address-top .toolbar-mainbar:has(.window-buttongroup.on-mainbar) {`
-  `min-height: calc(30px / var(--uiZoomLevel)) !important;`
-`}`
+/* === TOOLBAR & BUTTONS === */
+#browser.win.address-top .toolbar-mainbar:has(.window-buttongroup.on-mainbar),
+#browser.linux.address-top .toolbar-mainbar:has(.window-buttongroup.on-mainbar) {
+  min-height: calc(30px / var(--uiZoomLevel)) !important;
+}
 
-`.mainbar .toolbar-mainbar,`
-`.disable-titlebar#browser.win .window-buttongroup {`
-  `height: 30px !important;`
-`}`
+.mainbar .toolbar-mainbar,
+.disable-titlebar#browser.win .window-buttongroup {
+  height: 30px !important;
+}
 
-`.toolbar-mainbar .toolbar-extensions > .button-toolbar > button,`
-`.toolbar-mainbar .page-zoom-controls > .button-toolbar > button,`
-`.toolbar-mainbar > .button-toolbar > button,`
-`.toolbar-mainbar .toolbar-extensions > .toolbar-group > .button-toolbar > button,`
-`.toolbar-mainbar .page-zoom-controls > .toolbar-group > .button-toolbar > button,`
-`.toolbar-mainbar > .toolbar-group > .button-toolbar > button {`
-  `min-width: 32px !important;`
-`}`
+.toolbar-mainbar .toolbar-extensions > .button-toolbar > button,
+.toolbar-mainbar .page-zoom-controls > .button-toolbar > button,
+.toolbar-mainbar > .button-toolbar > button,
+.toolbar-mainbar .toolbar-extensions > .toolbar-group > .button-toolbar > button,
+.toolbar-mainbar .page-zoom-controls > .toolbar-group > .button-toolbar > button,
+.toolbar-mainbar > .toolbar-group > .button-toolbar > button {
+  min-width: 32px !important;
+}
 
-`.button-toolbar > button:hover,`
-`.button-toolbar > button:active {`
-  `background-color: rgb(0 0 0 / 30%) !important;`
-`}`
+.button-toolbar > button:hover,
+.button-toolbar > button:active {
+  background-color: rgb(0 0 0 / 30%) !important;
+}
 
-`/* Panel auto hide */`
-`div#panels-container.left.icons.overlay.minimized {`
-    `display: none;`
-`}`
+/* Panel auto hide */
+div#panels-container.left.icons.overlay.minimized {
+    display: none;
+}
 
-`div#panels-container.overlay.minimized {`
-    `position: absolute;`
-`}`
+div#panels-container.overlay.minimized {
+    position: absolute;
+}
+```
