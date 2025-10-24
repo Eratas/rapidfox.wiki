@@ -27,11 +27,6 @@ You can add [multiple CSS & JS files](https://www.reddit.com/r/VivaldiCSS/commen
 ```
 /* ================================================================
    VIVALDI BROWSER - ENHANCED UI TRANSPARENCY & AESTHETIC OVERRIDES
-   ================================================================
-   STATUS: BLESSED BY THE OMNISSIAH
-   PURPOSE: Glass-morphism implementation. Performance optimized.
-   COMPATIBILITY: Vivaldi 6.x+ | Modern CSS3 required
-   LAST SANCTIFIED: 2025.10.24
    ================================================================ */
 
 /* ╔═══════════════════════════════════════════════════════════════╗
@@ -237,8 +232,4 @@ div#panels-container.left.icons.overlay.minimized {
 div#panels-container.overlay.minimized {
   position: absolute; /* Floats over content. Does not affect layout flow. */
 }
-
-/* ================================================================
-   END TRANSMISSION - MACHINE SPIRIT SATISFIED
-   ================================================================ */
 ```
